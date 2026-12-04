@@ -15,3 +15,6 @@ object_detection - 17/08/26 - in this notebook, I used RF-DETR model, which has 
 OCR_number_plates - 24/08/26 - this is a mini notebook where I found a pre-trained OCR model online and gave it number plate images. This model can also recognise different languages and words, however I only used it as an ANPR demo. I also solidified my knowledge about how ANPR works, and made a diagram on it, which is situated below. 
 
 <img width="1920" height="1080" alt="detect and read pipeline (1)" src="https://github.com/user-attachments/assets/5e901748-473f-4cc0-973d-178edbcb0a26" />
+
+
+Blender Detecting Model - - For my final project, I created a 3D model of a monkey on Blender, and made an AI model that can recognise 'monkeys' based of the model I have given it. This incorporated 3D modelling skills, with making the background and setting the camera and lighting up so I could get a wide range of testing and validating images for the AI model, and also incorporated all that I had learnt since I started this internship. 
